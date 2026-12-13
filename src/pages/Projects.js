@@ -10,6 +10,7 @@ import geoGenieVideo from "../assets/GeoGenie.mp4";
 import tweetSentImg from "../assets/tweetSentimentAnalysis.png";
 import streamlineVideo from "../assets/StreamlineDemo.mp4"
 import summitSlopeVideo from "../assets/SummitSlopeDemo.mp4"
+import voice_auto from "../assets/Voice_Controlled_Auto_Demo.mp4"
 import "../styles/Projects.css";
 
 const Projects = () => {
@@ -34,6 +35,15 @@ const Projects = () => {
               videoPath={imageSegVideo}
               title="👁️🤖ML For Images"
               description="Built a real-time machine learning model to track pupil movement in eye images, enabling eye-based interaction with 99.5% segmentation accuracy at 60Hz. Designed for assistive communication and optimized for both speed and efficiency."
+            />
+          </Col>
+
+          <Col md={6} lg={4} className="project-card d-flex">
+            <ProjectCard
+              videoPath={voice_auto}
+              title="🗣️ Voice Controlled Automobile"
+              description="Developed an Arduino-based voice-controlled car using C/C++ and embedded systems. Integrated an Elechouse voice recognition module, Adafruit motor shield, and four DC motors to enable voice-activated movement. Implemented adjustable motor speeds using a potentiometer, along with selectable driving modes and LED status indicators."
+              ghLink="https://github.com/ShaunRichter/Embedded-Systems/tree/main/Project"
             />
           </Col>
 
