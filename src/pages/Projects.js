@@ -9,6 +9,7 @@ import imageSegVideo from "../assets/Image_Seg.mp4";
 import geoGenieVideo from "../assets/GeoGenie.mp4";
 import tweetSentImg from "../assets/tweetSentimentAnalysis.png";
 import streamlineVideo from "../assets/StreamlineDemo.mp4"
+import summitSlopeVideo from "../assets/SummitSlopeDemo.mp4"
 import "../styles/Projects.css";
 
 const Projects = () => {
@@ -51,6 +52,14 @@ const Projects = () => {
               title="💎Shards of the Grid"
               description="Our team developed a multiplayer game with Generative AI components in the form of a SaaS application using the Rails web framework."
               ghLink="https://github.com/olduiowahjmjohnsonSELT2024/projectdirectory-selt_2024_team_003"
+            />
+          </Col>
+
+          <Col md={6} lg={4} className="project-card d-flex">
+            <ProjectCard
+              videoPath={summitSlopeVideo}
+              title="🏔️ Summit Slope VR"
+              description="Developed a Unity VR game for the Meta Quest 2 where players race up a steep slope while dodging incoming projectiles. Implemented multiple difficulty levels, power-ups, knockback physics, and a competitive scoreboard."
             />
           </Col>
 
