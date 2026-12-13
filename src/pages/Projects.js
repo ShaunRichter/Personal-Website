@@ -8,6 +8,7 @@ import commNetsImg from "../assets/commNets.png";
 import imageSegVideo from "../assets/Image_Seg.mp4";
 import geoGenieVideo from "../assets/GeoGenie.mp4";
 import tweetSentImg from "../assets/tweetSentimentAnalysis.png";
+import streamlineVideo from "../assets/StreamlineDemo.mp4"
 import "../styles/Projects.css";
 
 const Projects = () => {
@@ -20,10 +21,18 @@ const Projects = () => {
         <Row className="justify-content-center">
           <Col md={6} lg={4} className="project-card d-flex">
             <ProjectCard
-              videoPath={asteroidsVideo}
-              title="☄️ Asteroids Arcade Game"
-              description="Added features to Asteroids using OOP, dynamic memory, SFML, inheritance & polymorphism. Also helped 100+ students learn advanced C++ concepts as a TA."
-              ghLink="https://github.com/ShaunRichter/Computers-In-Engineering/tree/main/hw7"
+              videoPath={streamlineVideo}
+              title="🍺 Streamline Bar App"
+              description="Developed a full-stack bar management application using React, Django, and Flutter. Implemented mobile ordering, role-based access, real-time order tracking, and analytics using AWS and REST APIs."
+              ghLink="https://github.com/uiowaSEP2025/sep2025-project-team_001"
+            />
+          </Col>
+
+          <Col md={6} lg={4} className="project-card d-flex">
+            <ProjectCard
+              videoPath={imageSegVideo}
+              title="👁️🤖ML For Images"
+              description="Built a real-time machine learning model to track pupil movement in eye images, enabling eye-based interaction with 99.5% segmentation accuracy at 60Hz. Designed for assistive communication and optimized for both speed and efficiency."
             />
           </Col>
 
@@ -47,18 +56,19 @@ const Projects = () => {
 
           <Col md={6} lg={4} className="project-card d-flex">
             <ProjectCard
-              imgPath={commNetsImg}
-              title="📡 Comm Nets Protocol"
-              description="Designed a secure and efficient messaging protocol over UDP for fast client-server communication. Features a lightweight handshake system, password protection, and custom packet headers to store and verify messages reliably."
-              ghLink="https://github.com/ShaunRichter/Communication-Networks"
+              videoPath={asteroidsVideo}
+              title="☄️ Asteroids Arcade Game"
+              description="Added features to Asteroids using OOP, dynamic memory, SFML, inheritance & polymorphism. Also helped 100+ students learn advanced C++ concepts as a TA."
+              ghLink="https://github.com/ShaunRichter/Computers-In-Engineering/tree/main/hw7"
             />
           </Col>
 
           <Col md={6} lg={4} className="project-card d-flex">
             <ProjectCard
-              videoPath={imageSegVideo}
-              title="👁️🤖ML For Images"
-              description="Built a real-time machine learning model to track pupil movement in eye images, enabling eye-based interaction with 99.5% segmentation accuracy at 60Hz. Designed for assistive communication and optimized for both speed and efficiency."
+              imgPath={commNetsImg}
+              title="📡 Comm Nets Protocol"
+              description="Designed a secure and efficient messaging protocol over UDP for fast client-server communication. Features a lightweight handshake system, password protection, and custom packet headers to store and verify messages reliably."
+              ghLink="https://github.com/ShaunRichter/Communication-Networks"
             />
           </Col>
 
