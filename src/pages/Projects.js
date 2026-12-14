@@ -12,7 +12,6 @@ import streamlineVideo from "../assets/StreamlineDemo.mp4"
 import summitSlopeVideo from "../assets/SummitSlopeDemo.mp4"
 import voice_auto from "../assets/Voice_Controlled_Auto_Demo.mp4"
 import compSecurityVideo from "../assets/CompSecurity_Video.mp4"
-import compSecurityPaper from "../assets/CompSecurity_Research_Paper.pdf";
 import "../styles/Projects.css";
 
 const Projects = () => {
@@ -80,7 +79,7 @@ const Projects = () => {
               videoPath={compSecurityVideo}
               title="🔐 Understanding and Mitigating Browser Fingerprinting"
               description="Co-authored a research paper examining browser fingerprinting and its use in online tracking. Explored techniques such as browser attribute standardization, randomization, and fingerprinting script detection to evaluate their effectiveness in improving online privacy."
-              paperLink={compSecurityPaper}
+              paperRoute="/research-paper"
             />
           </Col>
 

@@ -2,6 +2,7 @@ import React from "react";
 import Card from "react-bootstrap/Card";
 import Button from "react-bootstrap/Button";
 import { BsGithub } from "react-icons/bs";
+import { Link } from "react-router-dom";
 
 const ProjectCard = ({
   imgPath,
@@ -9,7 +10,7 @@ const ProjectCard = ({
   title,
   description,
   ghLink,
-  paperLink,
+  paperRoute,
 }) => {
   return (
     <Card className="project-card-view">
@@ -48,11 +49,11 @@ const ProjectCard = ({
             <BsGithub /> &nbsp; GitHub
           </Button>
         )}
-        {paperLink && (
+        {paperRoute && (
           <Button
+            as={Link}
+            to={paperRoute}
             variant="primary"
-            href={paperLink}
-            target="_blank"
             className="github-button mt-auto"
           >
             Research Paper

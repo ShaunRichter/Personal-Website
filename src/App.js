@@ -6,6 +6,7 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Footer from "./pages/Footer";
 import Resume from "./pages/Resume";
+import ResearchPaper from "./pages/ResearchPaper";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "./App.css";
 import ScrollToHashElement from "./components/ScrollToHashElement";
@@ -31,6 +32,7 @@ const App = () => {
           }
         />
         <Route path="/resume" element={<Resume />} />
+        <Route path="/research-paper" element={<ResearchPaper />} />
       </Routes>
     </Router>
   );
