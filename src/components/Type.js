@@ -6,14 +6,15 @@ const Type = () => {
     <h2 className="typewriter">
       <Typewriter
         words={[
-          "Software Developer 💻",
+          "Software Engineer 💻",
+          "Embedded Systems Developer ⚙️",
+          "Web Development 🌐",
+          "Verification & Testing 🧪",
+          "Project Management 📋",
+          "Effective Communicator 💬",
+          "Avid Learner 📚",
           "Problem Solver 🔍",
-          "Team Collaborator 🤝",
-          "Project Management 🗂️",
-          "CI/CD Practitioner 🛠️",
-          "Agile Developer 📈",
-          "Learner 📚",
-          "Communicator 💬"
+          "Systems Engineering 🛠️"
         ]}
         loop={0}
         cursor

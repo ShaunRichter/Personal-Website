@@ -21,20 +21,20 @@ const About = () => {
           {/* Description */}
           <div className="about-text">
             <p>
-              Hi, I'm Shaun! I was born and raised in Temecula, California, and now I'm living in Iowa City.
-              I earned my Bachelor's degree in Computer Science and Engineering with Honors and Highest Distinction
-              from the University of Iowa, and I'm currently pursuing my Master's in Electrical and Computer Engineering,
-              with a focus on Software Engineering.
+              Hi, I'm Shaun! I am from Temecula, California, and currently work as a Software Engineer II at Collins 
+              Aerospace in Cedar Rapids, Iowa. I develop embedded C/C++ software for aircraft communication systems, 
+              working on cockpit communication interfaces and aircraft radio functionality. My responsibilities include 
+              software development, writing and executing verification tests, authoring software requirements and detailed 
+              designs, and supporting system engineering activities.
             </p>
             <p>
-              I'm also working as a Software Engineer at Collins Aerospace, where I contribute to developing real-time
-              communication systems for aviation. I'm experienced in the fields of Software Engineering, Applied AI/ML,
-              and Human-Computer Interaction. Whether it's developing real-time software, exploring AI models, or refining
-              user interfaces, I'm always eager to dive into projects that blend innovation with impact.
+              I earned my Master of Science in Electrical and Computer Engineering from the University of Iowa in December 2025,
+              with a focus in Software Engineering. I also graduated with an Honors Bachelor of Science in Engineering in Computer 
+              Science and Engineering, earning Highest Distinction.
             </p>
             <p>
-              Outside of engineering, I enjoy playing and watching sports like football, soccer, pickleball, and volleyball,
-              spending time with friends, and watching movies.
+              Outside of work, I enjoy exploring new technologies, developing software projects, and continuing to expand my knowledge
+              across different areas of software engineering.
             </p>
           </div>
         </div>
