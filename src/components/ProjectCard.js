@@ -3,7 +3,14 @@ import Card from "react-bootstrap/Card";
 import Button from "react-bootstrap/Button";
 import { BsGithub } from "react-icons/bs";
 
-const ProjectCard = ({ imgPath, videoPath, title, description, ghLink }) => {
+const ProjectCard = ({
+  imgPath,
+  videoPath,
+  title,
+  description,
+  ghLink,
+  paperLink,
+}) => {
   return (
     <Card className="project-card-view">
       {videoPath ? (
@@ -39,6 +46,16 @@ const ProjectCard = ({ imgPath, videoPath, title, description, ghLink }) => {
             className="github-button mt-auto"
           >
             <BsGithub /> &nbsp; GitHub
+          </Button>
+        )}
+        {paperLink && (
+          <Button
+            variant="primary"
+            href={paperLink}
+            target="_blank"
+            className="github-button mt-auto"
+          >
+            Research Paper
           </Button>
         )}
       </Card.Body>

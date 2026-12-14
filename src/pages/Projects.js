@@ -11,6 +11,8 @@ import tweetSentImg from "../assets/tweetSentimentAnalysis.png";
 import streamlineVideo from "../assets/StreamlineDemo.mp4"
 import summitSlopeVideo from "../assets/SummitSlopeDemo.mp4"
 import voice_auto from "../assets/Voice_Controlled_Auto_Demo.mp4"
+import compSecurityVideo from "../assets/CompSecurity_Video.mp4"
+import compSecurityPaper from "../assets/CompSecurity_Research_Paper.pdf";
 import "../styles/Projects.css";
 
 const Projects = () => {
@@ -70,6 +72,15 @@ const Projects = () => {
               videoPath={summitSlopeVideo}
               title="🏔️ Summit Slope VR"
               description="Developed a Unity VR game for the Meta Quest 2 where players race up a steep slope while dodging incoming projectiles. Implemented multiple difficulty levels, power-ups, knockback physics, and a competitive scoreboard."
+            />
+          </Col>
+
+          <Col md={6} lg={4} className="project-card d-flex">
+            <ProjectCard
+              videoPath={compSecurityVideo}
+              title="🔐 Understanding and Mitigating Browser Fingerprinting"
+              description="Co-authored a research paper examining browser fingerprinting and its use in online tracking. Explored techniques such as browser attribute standardization, randomization, and fingerprinting script detection to evaluate their effectiveness in improving online privacy."
+              paperLink={compSecurityPaper}
             />
           </Col>
 
