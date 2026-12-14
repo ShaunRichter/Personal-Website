@@ -1,14 +1,20 @@
 {
   "files": {
     "main.css": "/static/css/main.b0d2c522.css",
-    "main.js": "/static/js/main.7890fcc7.js",
+    "main.js": "/static/js/main.122e97a3.js",
+    "static/media/CompSecurity_Video.mp4": "/static/media/CompSecurity_Video.d5d4430f1599130954a9.mp4",
     "static/media/Asteroids_Recording.mp4": "/static/media/Asteroids_Recording.5e555aef4053eca4e2d7.mp4",
+    "static/media/SummitSlopeDemo.mp4": "/static/media/SummitSlopeDemo.d42b6bff87d86988ae65.mp4",
     "static/media/GeoGenie.mp4": "/static/media/GeoGenie.b56f770669449b547865.mp4",
+    "static/media/MDB_Project_Demo.mp4": "/static/media/MDB_Project_Demo.8adc98f0f1e8bbf1b95e.mp4",
+    "static/media/StreamlineDemo.mp4": "/static/media/StreamlineDemo.ad0ba28d7493505b7393.mp4",
+    "static/media/Voice_Controlled_Auto_Demo.mp4": "/static/media/Voice_Controlled_Auto_Demo.5e65d8efa36d0f4baf76.mp4",
     "static/media/seltClipped.mp4": "/static/media/seltClipped.1e21b1b285e5a5106334.mp4",
     "static/media/drivesenseClipped.mp4": "/static/media/drivesenseClipped.482cf3214548214fb7a0.mp4",
     "static/media/Image_Seg.mp4": "/static/media/Image_Seg.e47dbcad750e94862f48.mp4",
     "static/media/pdf.worker.mjs": "/static/media/pdf.worker.dcc76dd394216c41764f.mjs",
     "static/media/self-portrait.jpg": "/static/media/self-portrait.517c3e412236cdb4212f.jpg",
+    "static/media/BrowserFingerprinting_Research_Paper.pdf": "/static/media/BrowserFingerprinting_Research_Paper.5535ac245b306ba526cd.pdf",
     "static/media/commNets.png": "/static/media/commNets.6fd0331d4c51c0883422.png",
     "static/media/tweetSentimentAnalysis.png": "/static/media/tweetSentimentAnalysis.65af4e01ce07db8ebb68.png",
     "static/media/resume.pdf": "/static/media/resume.46ccb38db27c37e6025a.pdf",
@@ -17,10 +23,10 @@
     "index.html": "/index.html",
     "static/media/gmail.svg": "/static/media/gmail.5f93003b135e241b018af7d37cf22723.svg",
     "main.b0d2c522.css.map": "/static/css/main.b0d2c522.css.map",
-    "main.7890fcc7.js.map": "/static/js/main.7890fcc7.js.map"
+    "main.122e97a3.js.map": "/static/js/main.122e97a3.js.map"
   },
   "entrypoints": [
     "static/css/main.b0d2c522.css",
-    "static/js/main.7890fcc7.js"
+    "static/js/main.122e97a3.js"
   ]
 }
