@@ -12,6 +12,7 @@ import streamlineVideo from "../assets/StreamlineDemo.mp4"
 import summitSlopeVideo from "../assets/SummitSlopeDemo.mp4"
 import voice_auto from "../assets/Voice_Controlled_Auto_Demo.mp4"
 import compSecurityVideo from "../assets/CompSecurity_Video.mp4"
+import moveRecommenderVideo from "../assets/MDB_Project_Demo.mp4"
 import "../styles/Projects.css";
 
 const Projects = () => {
@@ -43,8 +44,7 @@ const Projects = () => {
             <ProjectCard
               videoPath={voice_auto}
               title="🗣️ Voice Controlled Automobile"
-              description="Developed an Arduino-based voice-controlled car using C/C++ and embedded systems. Integrated an Elechouse voice recognition module, Adafruit motor shield, and four DC motors to enable voice-activated movement. Implemented adjustable motor speeds using a potentiometer, along with selectable driving modes and LED status indicators."
-              ghLink="https://github.com/ShaunRichter/Embedded-Systems/tree/main/Project"
+              description="Built an Arduino-based voice-controlled car using C/C++, integrating voice recognition, four DC motors, adjustable speeds, driving modes, and LED indicators."              ghLink="https://github.com/ShaunRichter/Embedded-Systems/tree/main/Project"
             />
           </Col>
 
@@ -80,6 +80,15 @@ const Projects = () => {
               title="🔐 Understanding and Mitigating Browser Fingerprinting"
               description="Co-authored a research paper examining browser fingerprinting and its use in online tracking. Explored techniques such as browser attribute standardization, randomization, and fingerprinting script detection to evaluate their effectiveness in improving online privacy."
               paperRoute="/research-paper"
+            />
+          </Col>
+
+          <Col md={6} lg={4} className="project-card d-flex">
+            <ProjectCard
+              videoPath={moveRecommenderVideo}
+              title="🍿 Movie Recommender"
+              description="A database-driven movie recommender using PostgreSQL, Redis caching, and Flask. Implemented cosine similarity on movie rating data to generate personalized movie recommendations."
+              ghLink="https://github.com/ShaunRichter/Movie_Recommender"
             />
           </Col>
 
